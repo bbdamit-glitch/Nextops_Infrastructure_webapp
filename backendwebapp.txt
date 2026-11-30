@@ -1,0 +1,7 @@
+az webapp deploy `
+  --resource-group "rg-nextops-ci-dev" `
+  --name "amitbackendwebapp" `
+  --src-path "C:\Users\amits\OneDrive\Desktop\deploy.zip" `
+  --type zip `
+  --async false `
+  --enable-kudu-warmup false
